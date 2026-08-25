@@ -29,3 +29,13 @@ CSE Student | Building real-world projects | DSA & Backend | Exploring AI
 - 🏥 **Nabha Telemed** — A healthcare platform with patient and doctor workflows
 - 🤖 **AI/Agent-based project** — Exploring practical applications of AI agents
 - 🧩 **DSA Practice** — Solving problems and strengthening problem-solving fundamentals
+
+  ## Featured Project
+
+### 🏥 Nabha Telemed
+
+A telemedicine platform designed to improve access to healthcare through patient and doctor portals, with symptom triage and online consultation workflows.
+
+**Tech:** React · Node.js · Express · Python
+
+[View Project](https://github.com/exceptionHandler007/nabha-telemed)
