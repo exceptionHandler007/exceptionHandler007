@@ -23,3 +23,9 @@ CSE Student | Building real-world projects | DSA & Backend | Exploring AI
 - REST APIs
 - Databases
 - Backend Development
+
+## Currently Building
+
+- 🏥 **Nabha Telemed** — A healthcare platform with patient and doctor workflows
+- 🤖 **AI/Agent-based project** — Exploring practical applications of AI agents
+- 🧩 **DSA Practice** — Solving problems and strengthening problem-solving fundamentals
